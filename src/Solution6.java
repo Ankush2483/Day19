@@ -1,3 +1,5 @@
+import java.util.Arrays;
+
 public class Solution6 {
     public int[]productExceptSelf(int[] num){
         int n=num.length;
@@ -20,7 +22,7 @@ public class Solution6 {
 
     public static void main(String[] args) {
         Solution6 s6 = new Solution6();
-       s6.productExceptSelf(new int[]{2, 3, 4, 5, 6});
-
+        int[] result = s6.productExceptSelf(new int[]{2, 3, 4, 5, 6});
+        System.out.println("Product of array except self: " + Arrays.toString(result));
     }
 }
